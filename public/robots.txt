@@ -1,0 +1,8 @@
+# Robots.txt for Elizabethton Fence Builders
+# https://elizabethtonfencebuilders.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://elizabethtonfencebuilders.com/sitemap-index.xml
